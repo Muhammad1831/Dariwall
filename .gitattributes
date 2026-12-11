@@ -1,0 +1,9 @@
+# Ensure GitHub Linguist reports Dart rather than generated platform runner code
+windows/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+ios/** linguist-vendored
+android/** linguist-vendored
+web/** linguist-vendored
+*.g.dart linguist-generated
+*.freezed.dart linguist-generated
